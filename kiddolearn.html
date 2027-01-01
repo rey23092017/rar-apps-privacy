@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KiddoLearn Privacy Policy</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f0f9ff; color: #0f172a; line-height: 1.65; }
+    main { max-width: 720px; margin: 40px auto; padding: 32px; background: #fff; border-radius: 16px; border: 2px solid #bae6fd; }
+    h1 { color: #0284c7; margin-top: 0; }
+    h2 { color: #0f172a; margin-top: 24px; font-size: 1.15rem; }
+    .meta { color: #475569; font-size: 0.95rem; }
+    .back { display: inline-block; margin-bottom: 16px; color: #0284c7; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">&larr; All Privacy Policies</a>
+    <h1>KiddoLearn Privacy Policy</h1>
+    <p class="meta"><strong>Effective Date:</strong> December 31, 2026 &nbsp;|&nbsp; <strong>Package:</strong> <code>com.rarapps.kiddolearn</code> &nbsp;|&nbsp; <strong>Developer:</strong> RAR Apps</p>
+
+    <h2>Summary</h2>
+    <p><strong>KiddoLearn does not collect, transmit, store remotely, or share any personal information from children or parents.</strong> The app works 100% offline with zero internet permissions.</p>
+
+    <h2>What the App Actually Does</h2>
+    <ol>
+      <li><strong>Zero Permissions:</strong> <code>AndroidManifest.xml</code> declares no runtime or install-time permissions (no Internet, Location, Camera, Microphone, Contacts, or Storage).</li>
+      <li><strong>Zero Third-Party SDKs:</strong> No ads, no analytics, no crash-reporting trackers, no social logins, no Google Play Services, and no Firebase.</li>
+      <li><strong>Local-Only Device Storage:</strong> All app data stays exclusively in app-private storage (<code>SharedPreferences</code>, <code>MODE_PRIVATE</code>) with <code>android:allowBackup="false"</code>:
+        <ul>
+          <li>Star totals, badge progress, and per-game completion counts.</li>
+          <li>Selected difficulty level (<code>Easy</code>, <code>Medium</code>, <code>Hard</code>).</li>
+          <li>Drawings saved to the in-app gallery.</li>
+          <li>Parent preferences (sound on/off, daily time limit, daily usage counter).</li>
+          <li>Optional Parent Gate PIN stored strictly as a <strong>salted SHA-256 hash</strong> (never plaintext).</li>
+        </ul>
+      </li>
+      <li><strong>Offline Read-Aloud Audio:</strong> All 12 story narration clips are bundled inside the app package (<code>res/raw/</code>). No audio leaves or enters the device over the network.</li>
+      <li><strong>No Purchases in v1.0.0:</strong> Version 1.0.0 contains no in-app purchases or external checkout links. If a future version adds Amazon Appstore In-App Purchasing or optional AI features, this policy will be updated prior to release.</li>
+    </ol>
+
+    <h2>Deleting Your Data</h2>
+    <p>Parents can reset learning progress from inside the PIN-protected <strong>Parents</strong> screen, or delete all app data and saved drawings at any time by clearing the app's storage or uninstalling KiddoLearn from the Fire Tablet.</p>
+
+    <h2>Children's Privacy Compliance</h2>
+    <p>Because KiddoLearn collects zero data and operates completely offline, it is designed to comply with child-directed app requirements (including COPPA and Amazon Appstore family guidelines).</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this privacy policy, add your public support email here before publishing this URL in the Amazon Developer Console.</p>
+  </main>
+</body>
+</html>
